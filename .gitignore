@@ -1,0 +1,6 @@
+*.class
+out/
+transactions.txt
+.DS_Store
+.vscode/
+.idea/
